@@ -54,7 +54,7 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 [[/images/update-cluster.png]]
 
-3.2 Step 3: Set Auto Scaling (optional) хүртэл гүйлгэж, зураг дээр үзүүлсэн утгуудыг оруулна.
+3.2 **Step 3: Set Auto Scaling (optional)** хүртэл гүйлгэж, зураг дээр үзүүлсэн утгуудыг оруулна.
 
 [[/images/update-service.png]]
 
