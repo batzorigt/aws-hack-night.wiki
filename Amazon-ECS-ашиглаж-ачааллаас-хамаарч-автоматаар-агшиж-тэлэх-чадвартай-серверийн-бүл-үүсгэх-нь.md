@@ -54,7 +54,7 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 [[/images/update-cluster.png]]
 
-3.2 Step 3: Set Auto Scaling (optional) хүртэл гүйлгэж, Configure Service Auto Scaling to ...-г сонгоно.
+3.2 Step 3: Set Auto Scaling (optional) хүртэл гүйлгэж, здрав дээрх утгуудыг оруулна.
 
 [[/images/update-service.png]]
 
