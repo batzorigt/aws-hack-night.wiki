@@ -39,9 +39,12 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 Бүл амжилттай үүссэн бол иймэрхүү дэлгэц харагдна. 
 [[/images/result.png]]
 
+
+
 **3. Автоматаар агшиж тэлэх чадвар нэмэх**<br>
-Сервисийг сонгоод update товчийг дарна.
+3.1 Сервисийг сонгоод update товчийг дарна.
 [[/images/update-cluster.png]]
+3.2 
 
 IAM roles, security groups, load balancers, Amazon CloudWatch Events, AWS CloudFormation templates, and AWS CloudTrail logs.
 Гүнзгийрүүлэн үзэх холбоос
