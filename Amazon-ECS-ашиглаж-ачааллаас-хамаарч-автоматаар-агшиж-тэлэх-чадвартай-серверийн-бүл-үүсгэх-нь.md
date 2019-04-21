@@ -62,6 +62,10 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 [[/images/scale-out-policy.png]][[/images/scale-out-action.png]][[/images/scale-in-policy.png]][[/images/scale-in-action.png]][[/images/scaling-policy-result.png]][[/images/scaling-policy-review.png]][[/images/update-service-result.png]]
 
+3.4 Зохистой тохиргоо хийсэн үед доорх шиг ачаалал нэмэгдвэл таскийн тоо өсч буурна.
+
+[[/images/adjust-auto-scaling.png]][[/images/provisioning.png]][[/images/peak-load.png]][[/images/medium-load.png]][[/images/min-load.png]][[/images/cloudwatch-alarm.png]]
+ 
 IAM roles, security groups, load balancers, Amazon CloudWatch Events, AWS CloudFormation templates, and AWS CloudTrail logs.
 Гүнзгийрүүлэн үзэх холбоос
 * https://aws.amazon.com/ecs/
