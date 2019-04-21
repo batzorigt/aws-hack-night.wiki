@@ -16,17 +16,17 @@ AWS дээр контэинержуулсан апиликэишнийг ажи�
 ![](https://d1.awsstatic.com/diagrams/product-page-diagrams/product-page-diagram_ECS_1.86ebd8c223ec8b55aa1903c423fbe4e672f3daf7.png)
 [[/images/outline.png]]
 
-**Нэгдүгээр алхам: Container & Task тодорхойлно**
+**Нэгдүгээр алхам: Container & Task тодорхойлох**
 [[/images/step1.png]]
 
-**Хоёрдугаар алхам: Сервис тодорхойлно**
+**Хоёрдугаар алхам: Сервис тодорхойлох**
 [[/images/step2.png]]
 
-**Гуравдугаар алхам: Бүл тодорхойлно**
+**Гуравдугаар алхам: Бүл тодорхойлох**
 [[/images/step3.png]]
 
-**Дөрөвдүгээр алхам: Хянана **
-[[/images/step3.png]]
+**Дөрөвдүгээр алхам: Хянах **
+[[/images/step4.png]]
 
 Гүнзгийрүүлэн үзэх холбоос
 * https://aws.amazon.com/ecs/
