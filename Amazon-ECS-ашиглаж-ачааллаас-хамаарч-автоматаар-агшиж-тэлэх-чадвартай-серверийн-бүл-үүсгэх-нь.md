@@ -54,7 +54,9 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 [[/images/update-cluster.png]]
 
-3.2 
+3.2 Step 3: Set Auto Scaling (optional) хүртэл гүйлгэж, Configure Service Auto Scaling to ...-г сонгоно.
+
+[[/images/update-service.png]]
 
 IAM roles, security groups, load balancers, Amazon CloudWatch Events, AWS CloudFormation templates, and AWS CloudTrail logs.
 Гүнзгийрүүлэн үзэх холбоос
