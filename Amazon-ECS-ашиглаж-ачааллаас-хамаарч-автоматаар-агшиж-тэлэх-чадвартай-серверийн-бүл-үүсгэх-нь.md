@@ -16,10 +16,9 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 **1.1 Ажиллах зарчим**
 
 ![](https://d1.awsstatic.com/diagrams/product-page-diagrams/product-page-diagram_ECS_1.86ebd8c223ec8b55aa1903c423fbe4e672f3daf7.png)
-[[/images/outline.png]]
 
 **2. Серверийн бүл үүсгэх**
-
+[[/images/outline.png]]
 **2.1 Нэгдүгээр алхам: \Container болон Task тодорхойлох**<br>
 Докер иймэж, санах ойн хэмжээ, тооцоолох хүчин чадал, 
 хаана байршуулахыг зааж өгнө. 
