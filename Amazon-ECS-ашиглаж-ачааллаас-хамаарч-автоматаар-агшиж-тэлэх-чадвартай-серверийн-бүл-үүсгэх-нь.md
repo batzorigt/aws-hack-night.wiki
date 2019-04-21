@@ -1,8 +1,9 @@
 **Зорилго**
 
-Amazon ECS ашиглаж ачааллаас хамаарч автоматаар өргөсөж-нарийсдаг* серверийн бүл буюу кластер үүсгэж үзнэ.
+Amazon ECS ашиглаж ачааллаас хамаарч автоматаар өргөсөж-нарийсдаг*<br> 
+серверийн бүл буюу кластер үүсгэж үзнэ.
 
-_\* Тооцоолох хүчин чадлыг ихэсгэж багасгах талаар бичсэн болно. Scalable: агшиж тэлэх чадвартай; horizontal scaling (scale out/in): өргөсгөж/нарийсгах; vertical scaling (scale up/down): өндөрсгөж/намсгах<br><br>_
+_\* Тооцоолох хүчин чадлыг ихэсгэж багасгах талаар бичсэн болно. <br>Scalable: агшиж тэлэх чадвартай; horizontal scaling (scale out/in): өргөсгөж/нарийсгах; <br>vertical scaling (scale up/down): өндөрсгөж/намсгах<br><br>_
 
 **Агуулга** 
 1. Amazon ECS-ийн талаар товчхон
@@ -17,15 +18,17 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 **1.1 Ажиллах зарчим**
 
-![](https://d1.awsstatic.com/diagrams/product-page-diagrams/product-page-diagram_ECS_1.86ebd8c223ec8b55aa1903c423fbe4e672f3daf7.png)<br><br>
+![](https://d1.awsstatic.com/diagrams/product-page-diagrams/product-page-diagram_ECS_1.86ebd8c223ec8b55aa1903c423fbe4e672f3daf7.png)
 
 **2. Серверийн бүл үүсгэх**
 
-[[/images/outline.png]]<br><br>
+[[/images/outline.png]]
+
 **2.1 Нэгдүгээр алхам: Container болон Task тодорхойлох**
 
-Докер иймэж, санах ойн хэмжээ, тооцоолох хүчин чадал, хаана байршуулахыг зааж өгнө. 
+Get started товчийг дарж докер иймэж, санах ойн хэмжээ, тооцоолох хүчин чадал, хаана байршуулахыг зааж өгнө. 
 
+[[/images/get-started.png]]
 [[/images/step1.png]]
 
 **2.2 Хоёрдугаар алхам: Сервис тодорхойлох**
