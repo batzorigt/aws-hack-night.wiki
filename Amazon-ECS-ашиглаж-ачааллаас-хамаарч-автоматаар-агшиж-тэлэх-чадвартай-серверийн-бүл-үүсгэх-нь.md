@@ -1,25 +1,25 @@
 Энэхүү семинараар Amazon ECS ашиглаж ачааллаас хамаарч автоматаар өргөсөж-нарийсдаг* серверийн бүл буюу кластер үүсгэж үзнэ.
 
-\***Тооцоолох хүчин чадлыг ихэсгэж багасгах**: агшиж тэлэх чадвартай: scalable; өргөсгөж-нарийсгах: scale out-scale in (horizontal scaling); өндөрсгөж-намсгах: scale up-scale down (vertical scaling)
+_\* Тооцоолох хүчин чадлыг ихэсгэж багасгах талаар бичсэн болно. Scalable: агшиж тэлэх чадвартай; horizontal scaling (scale out/in): өргөсгөж/нарийсгах; vertical scaling (scale up/down): өндөрсгөж/намсгах<br><br>_
 
 **Семинарын агуулга** 
 1. Amazon ECS-ийн талаар товчхон
 2. Серверийн бүл үүсгэх
-3. Автоматаар агшиж тэлэх чадвар нэмэх 
+3. Автоматаар агшиж тэлэх чадвар нэмэх<br><br>
 
 **1. Amazon ECS-ийн талаар товчхон**
 
 AWS дээр докержуулсан (чингэлэгжүүлсэн) апиликэишнийг ажиллуулах, docker container-ийн бүл үүсгэж, удирдах-скэил хийх ажиллагааг хөнгөвчилсөн сервис юм. Докер контэинерийг дараах 2 янзаар ажиллуулж (launch type) болно:
 * Fargate (энэ удаад зөвхөн fargate ашиглана)
-* EC2
+* EC2<br><br>
 
 **1.1 Ажиллах зарчим**
 
-![](https://d1.awsstatic.com/diagrams/product-page-diagrams/product-page-diagram_ECS_1.86ebd8c223ec8b55aa1903c423fbe4e672f3daf7.png)
+![](https://d1.awsstatic.com/diagrams/product-page-diagrams/product-page-diagram_ECS_1.86ebd8c223ec8b55aa1903c423fbe4e672f3daf7.png)<br><br>
 
 **2. Серверийн бүл үүсгэх**
 
-[[/images/outline.png]]
+[[/images/outline.png]]<br><br>
 **2.1 Нэгдүгээр алхам: Container болон Task тодорхойлох**
 
 Докер иймэж, санах ойн хэмжээ, тооцоолох хүчин чадал, 
