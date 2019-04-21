@@ -58,6 +58,9 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 [[/images/update-service.png]]
 
+3.3 Add auto scaling товчийг дарж
+
+
 IAM roles, security groups, load balancers, Amazon CloudWatch Events, AWS CloudFormation templates, and AWS CloudTrail logs.
 Гүнзгийрүүлэн үзэх холбоос
 * https://aws.amazon.com/ecs/
