@@ -58,8 +58,9 @@ AWS дээр докержуулсан (чингэлэгжүүлсэн) апил�
 
 [[/images/update-service.png]]
 
-3.3 Add auto scaling товчийг дарж
+3.3 Add scaling policy товчийг дарж, зураг дээрх шигээр тохируулна.
 
+[[/images/scale-out-policy.png]][[/images/scale-out-action.png]][[/images/scale-in-policy.png]][[/images/scale-in-action.png]][[/images/scaling-policy-result.png]][[/images/scaling-policy-review.png]]
 
 IAM roles, security groups, load balancers, Amazon CloudWatch Events, AWS CloudFormation templates, and AWS CloudTrail logs.
 Гүнзгийрүүлэн үзэх холбоос
