@@ -1,6 +1,6 @@
 Энэхүү семинараар Amazon ECS ашиглаж ачааллаас хамаарч автоматаар өргөсөж-нарийсдаг* серверийн бүл буюу кластер үүсгэж үзнэ.
 
-\***Тооцоолох хүчин чадлыг ихэсгэж багасгах**: агшиж тэлэх чадвартай: scalable; нарийсгаж-өргөсгөх: scale in-scale out (horizontal scaling); намсгаж-өндөрсгөх: scale down-scale up (vertical scaling)
+\***Тооцоолох хүчин чадлыг ихэсгэж багасгах**: агшиж тэлэх чадвартай: scalable; өргөсгөж-нарийсгах: scale out-scale in (horizontal scaling); өндөрсгөж-намсгах: scale up-scale down (vertical scaling)
 
 **Семинарын агуулга** 
 1. Amazon ECS-ийн талаар товчхон
