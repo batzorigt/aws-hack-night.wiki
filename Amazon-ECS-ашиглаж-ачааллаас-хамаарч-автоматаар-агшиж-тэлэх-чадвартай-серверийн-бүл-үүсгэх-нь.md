@@ -72,3 +72,13 @@ Get started товчийг дарж докер иймэж, санах ойн х�
 3.4 Зохистой тохиргоо хийсэн үед доорх шиг ачааллаас хамаарч таскийн тоо өсч буурна.
 
 [[/images/adjust-auto-scaling.png]][[/images/provisioning.png]][[/images/peak-load.png]][[/images/medium-load.png]][[/images/min-load.png]][[/images/cloudwatch-alarm.png]]
+
+1. https://aws.amazon.com/ecs/
+
+
+https://github.com/Calliari/docker-intro
+https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
+https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
+https://docs.docker.com/get-started/
+https://aws.amazon.com/ecs/getting-started/
+https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/
