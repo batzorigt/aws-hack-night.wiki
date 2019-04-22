@@ -76,11 +76,11 @@ Get started товчийг дарж докер иймэж, санах ойн х�
 ***
 
 **Тус викид байгаа зургийг доорхоос авч ашигласан болно:**
-1. https://aws.amazon.com/ecs/
-2. https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
+* https://aws.amazon.com/ecs/
+* https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
 <br><br>
 **Хэрэг болох холбоос**
-1. https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
-2. https://docs.docker.com/get-started/
-3. https://aws.amazon.com/ecs/getting-started/
-4. https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/
+* https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
+* https://docs.docker.com/get-started/
+* https://aws.amazon.com/ecs/getting-started/
+* https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/
