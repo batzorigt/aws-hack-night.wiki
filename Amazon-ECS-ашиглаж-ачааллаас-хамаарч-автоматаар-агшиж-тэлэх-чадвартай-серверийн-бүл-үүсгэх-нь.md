@@ -73,12 +73,14 @@ Get started товчийг дарж докер иймэж, санах ойн х�
 
 [[/images/adjust-auto-scaling.png]][[/images/provisioning.png]][[/images/peak-load.png]][[/images/medium-load.png]][[/images/min-load.png]][[/images/cloudwatch-alarm.png]]
 
+**Ашигласан холбоос**
 1. https://aws.amazon.com/ecs/
+2. https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
 
-
-https://github.com/Calliari/docker-intro
-https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
-https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
-https://docs.docker.com/get-started/
-https://aws.amazon.com/ecs/getting-started/
-https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/
+**Ашигласан холбоос**
+1. https://github.com/Calliari/docker-intro
+2. https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
+3. https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
+4. https://docs.docker.com/get-started/
+5. https://aws.amazon.com/ecs/getting-started/
+6. https://cloudonaut.io/eks-vs-ecs-orchestrating-containers-on-aws/
