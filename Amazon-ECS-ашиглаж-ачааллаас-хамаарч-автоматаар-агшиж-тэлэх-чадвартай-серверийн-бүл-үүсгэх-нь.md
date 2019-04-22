@@ -73,11 +73,13 @@ Get started товчийг дарж докер иймэж, санах ойн х�
 
 [[/images/adjust-auto-scaling.png]][[/images/provisioning.png]][[/images/peak-load.png]][[/images/medium-load.png]][[/images/min-load.png]][[/images/cloudwatch-alarm.png]]
 
+***
 
 **Тус викид байгаа зургийг доорхоос авч ашигласан болно:**
 1. https://aws.amazon.com/ecs/
 2. https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
 
+***
 
 **Хэрэг болох холбоос**
 1. https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
