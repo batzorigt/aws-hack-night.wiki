@@ -5,7 +5,7 @@ Amazon ECS ашиглаж ачааллаас хамаарч автоматаар
 
 [[/images/goal.png]]
 
-_\* Тооцоолох хүчин чадлыг ихэсгэж багасгах талаар бичсэн болно. <br>Scalable: агшиж тэлэх чадвартай; horizontal scaling (scale out/in): өргөсгөж/нарийсгах; <br>vertical scaling (scale up/down): өндөрсгөж/намсгах<br><br>_
+_\* Тооцоолох хүчин чадлыг ихэсгэж багасгах талаар бичсэн болно. <br>Scalable: агшиж тэлэх чадвартай; Horizontal scaling (scale out/in): өргөсгөж/нарийсгах; <br>Vertical scaling (scale up/down): өндөрсгөж/намсгах<br><br>_
 
 **Агуулга** 
 1. Amazon ECS-ийн талаар товчхон
