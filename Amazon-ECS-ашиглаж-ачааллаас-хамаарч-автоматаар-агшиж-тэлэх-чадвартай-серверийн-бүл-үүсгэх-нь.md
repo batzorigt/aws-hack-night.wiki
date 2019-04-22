@@ -77,7 +77,7 @@ Get started товчийг дарж докер иймэж, санах ойн х�
 1. https://aws.amazon.com/ecs/
 2. https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
 
-**Ашигласан холбоос**
+**Хэрэг болох холбоос**
 1. https://github.com/Calliari/docker-intro
 2. https://github.com/awslabs/aws-cloudformation-templates/tree/master/aws/services/ECS
 3. https://docs.aws.amazon.com/AmazonECS/latest/developerguide/example_task_definitions.html
